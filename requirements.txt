@@ -1,0 +1,40 @@
+# Core RAG / LangChain
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-mistralai
+langchain-chroma
+
+# Vector Database
+chromadb
+
+# LLM / AI Providers
+openai
+mistralai
+
+# Document Processing
+pypdf
+python-docx
+unstructured
+
+# Backend API
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Data Validation / Configuration
+pydantic
+python-dotenv
+
+# Tokenization
+tiktoken
+
+# HTTP / Utilities
+requests
+
+# Optional: local Mistral/Ollama support
+langchain-ollama
+
+# Optional: RAG evaluation
+ragas
